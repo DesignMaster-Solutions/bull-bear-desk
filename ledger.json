@@ -21690,5 +21690,186 @@
   "positionAfter": null,
   "prevHash": "d3e1ffb5cd11f5905dd4c3f56f59b67a4eb26646d1d62c54505726cc34e0d2e7",
   "hash": "677782b7a1363f9bb995d8d492471705aa66033f418bdd4c9628bd88c1b404f1"
+ },
+ {
+  "symbol": "BTCUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "BTCUSD",
+   "asOf": "2026-11-29",
+   "price": 59953.9,
+   "chg1d": 1.06,
+   "chg7d": -1.99,
+   "sma20": 63613.99,
+   "sma50": 73321.964,
+   "rsi14": 29.52,
+   "atr14": 3011.25,
+   "volRatio": 0.88,
+   "high30": 80440.8,
+   "low30": 58806.3,
+   "fng": 11,
+   "kol": {
+    "token": "BTC",
+    "side": "bear",
+    "bull": 0,
+    "bear": 3,
+    "voices": 8,
+    "conviction": 0.4
+   }
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "oversold",
+     "weight": 1,
+     "because": "RSI14 29.52 is oversold; mean reversion favors a bounce."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 11 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 59953.9 sits below SMA20 63613.99, which is below SMA50 73321.964: the trend is down."
+    },
+    {
+     "id": "kol_converge_bear",
+     "weight": 2,
+     "because": "3 of 8 trusted voices converge bearish on BTC (avg conviction 0.4)."
+    }
+   ],
+   "score": -2,
+   "action": "HOLD",
+   "reason": "Bear case wins (score -2); long-only desk stays flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "677782b7a1363f9bb995d8d492471705aa66033f418bdd4c9628bd88c1b404f1",
+  "hash": "75db599dfb535929d162b7f3f9c3273577be10a4b3e065eb5586608c44b33f6e"
+ },
+ {
+  "symbol": "ETHUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "ETHUSD",
+   "asOf": "2026-11-29",
+   "price": 1654.33,
+   "chg1d": 0.5,
+   "chg7d": -3.9,
+   "sma20": 1778.647,
+   "sma50": 2117.1496,
+   "rsi14": 29.23,
+   "atr14": 99.7914,
+   "volRatio": 0.83,
+   "high30": 2423.16,
+   "low30": 1619.32,
+   "fng": 11
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "oversold",
+     "weight": 1,
+     "because": "RSI14 29.23 is oversold; mean reversion favors a bounce."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 11 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 1654.33 sits below SMA20 1778.647, which is below SMA50 2117.1496: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -3.9% over 7 days."
+    }
+   ],
+   "score": -1,
+   "action": "HOLD",
+   "reason": "No edge (score -1); stay flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "75db599dfb535929d162b7f3f9c3273577be10a4b3e065eb5586608c44b33f6e",
+  "hash": "774c8c4ca1e6ba553e13a9a1715ab21b2bebbf39418d787893541a84ef655253"
+ },
+ {
+  "symbol": "SOLUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "SOLUSD",
+   "asOf": "2026-11-29",
+   "price": 71.31,
+   "chg1d": 1.18,
+   "chg7d": 0.98,
+   "sma20": 73.407,
+   "sma50": 88.9698,
+   "rsi14": 46.54,
+   "atr14": 4.2814,
+   "volRatio": 0.7,
+   "high30": 95.53,
+   "low30": 68.72,
+   "fng": 11
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 11 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 71.31 sits below SMA20 73.407, which is below SMA50 88.9698: the trend is down."
+    }
+   ],
+   "score": -1,
+   "action": "HOLD",
+   "reason": "No edge (score -1); stay flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "774c8c4ca1e6ba553e13a9a1715ab21b2bebbf39418d787893541a84ef655253",
+  "hash": "5ceaa0bdcdf4bf840ebc0d4b2feaffe027458c1d204be34d30e522c11cd8f52b"
  }
 ]
