@@ -22042,5 +22042,199 @@
   "positionAfter": null,
   "prevHash": "1b24167ae54460d60b0b3c387f87ca97a3095a1108d0edb957f066e3e117a4d1",
   "hash": "8968ea4e44f097bc9883a13a33adadde689f5a64450efebca790fe33666fec28"
+ },
+ {
+  "symbol": "BTCUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "BTCUSD",
+   "asOf": "2026-12-01",
+   "price": 59636.3,
+   "chg1d": 0.17,
+   "chg7d": -0.18,
+   "sma20": 62191.27,
+   "sma50": 72397.196,
+   "rsi14": 29.89,
+   "atr14": 3094.6857,
+   "volRatio": 1.09,
+   "high30": 80440.8,
+   "low30": 58806.3,
+   "fng": 12,
+   "kol": {
+    "token": "BTC",
+    "side": "bull",
+    "bull": 3,
+    "bear": 1,
+    "voices": 8,
+    "conviction": 0.4
+   }
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "oversold",
+     "weight": 1,
+     "because": "RSI14 29.89 is oversold; mean reversion favors a bounce."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 12 (extreme fear): contrarian buy zone."
+    },
+    {
+     "id": "kol_converge_bull",
+     "weight": 2,
+     "because": "3 of 8 trusted voices converge bullish on BTC (avg conviction 0.4)."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 59636.3 sits below SMA20 62191.27, which is below SMA50 72397.196: the trend is down."
+    }
+   ],
+   "score": 2,
+   "action": "BUY",
+   "reason": "Bull case wins (score 2). Size so a stop-out loses at most 1% of equity, capped at 25% exposure.",
+   "trade": {
+    "side": "buy",
+    "qty": 0.016157,
+    "price": 59636.3,
+    "stop": 53446.9286,
+    "target": 68920.3571
+   }
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 59636.3,
+   "qty": 0.016157,
+   "stop": 53446.9286,
+   "target": 68920.3571
+  },
+  "prevHash": "8968ea4e44f097bc9883a13a33adadde689f5a64450efebca790fe33666fec28",
+  "hash": "8ff1dca2b47c610aadc642e89736a3bbca8f553086f38f3052f250f15cf66ad2"
+ },
+ {
+  "symbol": "ETHUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "ETHUSD",
+   "asOf": "2026-12-01",
+   "price": 1661.51,
+   "chg1d": -0.12,
+   "chg7d": -0.96,
+   "sma20": 1739.671,
+   "sma50": 2084.083,
+   "rsi14": 31.07,
+   "atr14": 98.23,
+   "volRatio": 1.03,
+   "high30": 2423.16,
+   "low30": 1619.32,
+   "fng": 12
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 12 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 1661.51 sits below SMA20 1739.671, which is below SMA50 2084.083: the trend is down."
+    }
+   ],
+   "score": -1,
+   "action": "HOLD",
+   "reason": "No edge (score -1); stay flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "8ff1dca2b47c610aadc642e89736a3bbca8f553086f38f3052f250f15cf66ad2",
+  "hash": "a91ee1fcdcb8c0b5997cfbee04e3e003f07b0f464f5cc008f2d1f67bfbddb8a5"
+ },
+ {
+  "symbol": "SOLUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "SOLUSD",
+   "asOf": "2026-12-01",
+   "price": 72.4,
+   "chg1d": -0.11,
+   "chg7d": 4.04,
+   "sma20": 72.3295,
+   "sma50": 87.5306,
+   "rsi14": 42.13,
+   "atr14": 4.0871,
+   "volRatio": 0.82,
+   "high30": 95.53,
+   "low30": 68.72,
+   "fng": 12
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "momentum_7d_up",
+     "weight": 1,
+     "because": "Up 4.04% over 7 days."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 12 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [],
+   "score": 2,
+   "action": "BUY",
+   "reason": "Bull case wins (score 2). Size so a stop-out loses at most 1% of equity, capped at 25% exposure.",
+   "trade": {
+    "side": "buy",
+    "qty": 12.233613,
+    "price": 72.4,
+    "stop": 64.2258,
+    "target": 84.6613
+   }
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 72.4,
+   "qty": 12.233613,
+   "stop": 64.2258,
+   "target": 84.6613
+  },
+  "prevHash": "a91ee1fcdcb8c0b5997cfbee04e3e003f07b0f464f5cc008f2d1f67bfbddb8a5",
+  "hash": "2d0ea358e2539dd339ea4fc6ae283f82fc3df64ecbc0db840a00ed4a542f42b5"
  }
 ]
