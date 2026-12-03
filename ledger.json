@@ -22236,5 +22236,182 @@
   },
   "prevHash": "a91ee1fcdcb8c0b5997cfbee04e3e003f07b0f464f5cc008f2d1f67bfbddb8a5",
   "hash": "2d0ea358e2539dd339ea4fc6ae283f82fc3df64ecbc0db840a00ed4a542f42b5"
+ },
+ {
+  "symbol": "BTCUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "BTCUSD",
+   "asOf": "2026-12-02",
+   "price": 58865.8,
+   "chg1d": -1.29,
+   "chg7d": -2.49,
+   "sma20": 61566.025,
+   "sma50": 71912.488,
+   "rsi14": 32.71,
+   "atr14": 3025.7071,
+   "volRatio": 0.74,
+   "high30": 80440.8,
+   "low30": 58806.3,
+   "fng": 12
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 59636.3,
+   "qty": 0.016157,
+   "stop": 53446.9286,
+   "target": 68920.3571
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 12 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 58865.8 sits below SMA20 61566.025, which is below SMA50 71912.488: the trend is down."
+    }
+   ],
+   "score": -1,
+   "action": "HOLD",
+   "reason": "Keep the long: score -1, stop 53446.9286, target 68920.3571.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 59636.3,
+   "qty": 0.016157,
+   "stop": 53446.9286,
+   "target": 68920.3571
+  },
+  "prevHash": "2d0ea358e2539dd339ea4fc6ae283f82fc3df64ecbc0db840a00ed4a542f42b5",
+  "hash": "5f5854c9e122bc9a871a1a77a74c3953882e0cd54982f4dc0f834b9fe87e5b86"
+ },
+ {
+  "symbol": "ETHUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "ETHUSD",
+   "asOf": "2026-12-02",
+   "price": 1645.02,
+   "chg1d": -0.99,
+   "chg7d": -2.69,
+   "sma20": 1721.0645,
+   "sma50": 2067.064,
+   "rsi14": 33.56,
+   "atr14": 95.9229,
+   "volRatio": 0.88,
+   "high30": 2423.16,
+   "low30": 1619.32,
+   "fng": 12
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 12 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 1645.02 sits below SMA20 1721.0645, which is below SMA50 2067.064: the trend is down."
+    }
+   ],
+   "score": -1,
+   "action": "HOLD",
+   "reason": "No edge (score -1); stay flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "5f5854c9e122bc9a871a1a77a74c3953882e0cd54982f4dc0f834b9fe87e5b86",
+  "hash": "c4dd46089bd22c7464b7fce7bf5222e7bfe510795983c5b1da2778fcb27ba2eb"
+ },
+ {
+  "symbol": "SOLUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "SOLUSD",
+   "asOf": "2026-12-02",
+   "price": 70.47,
+   "chg1d": -2.67,
+   "chg7d": 0.11,
+   "sma20": 71.772,
+   "sma50": 86.8054,
+   "rsi14": 41.24,
+   "atr14": 4.0807,
+   "volRatio": 0.59,
+   "high30": 95.53,
+   "low30": 68.72,
+   "fng": 12
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 72.4,
+   "qty": 12.233613,
+   "stop": 64.2258,
+   "target": 84.6613
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 12 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 70.47 sits below SMA20 71.772, which is below SMA50 86.8054: the trend is down."
+    }
+   ],
+   "score": -1,
+   "action": "HOLD",
+   "reason": "Keep the long: score -1, stop 64.2258, target 84.6613.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 72.4,
+   "qty": 12.233613,
+   "stop": 64.2258,
+   "target": 84.6613
+  },
+  "prevHash": "c4dd46089bd22c7464b7fce7bf5222e7bfe510795983c5b1da2778fcb27ba2eb",
+  "hash": "103578b3a426f4edc27aaf4d3d3fa31b06402648299fb35a4a1186636aac1331"
  }
 ]
