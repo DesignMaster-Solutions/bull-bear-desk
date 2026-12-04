@@ -22413,5 +22413,230 @@
   },
   "prevHash": "c4dd46089bd22c7464b7fce7bf5222e7bfe510795983c5b1da2778fcb27ba2eb",
   "hash": "103578b3a426f4edc27aaf4d3d3fa31b06402648299fb35a4a1186636aac1331"
+ },
+ {
+  "symbol": "BTCUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "BTCUSD",
+   "asOf": "2026-12-03",
+   "price": 52760.7,
+   "chg1d": -10.37,
+   "chg7d": -12.79,
+   "sma20": 60792.265,
+   "sma50": 71336.174,
+   "rsi14": 22.99,
+   "atr14": 3466.0071,
+   "volRatio": 4.52,
+   "high30": 80440.8,
+   "low30": 52760.7,
+   "fng": 13
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 59636.3,
+   "qty": 0.016157,
+   "stop": 53446.9286,
+   "target": 68920.3571
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "oversold",
+     "weight": 1,
+     "because": "RSI14 22.99 is oversold; mean reversion favors a bounce."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 13 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 52760.7 sits below SMA20 60792.265, which is below SMA50 71336.174: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -12.79% over 7 days."
+    },
+    {
+     "id": "volume_confirms_down",
+     "weight": 1,
+     "because": "Volume is 4.52x its 20-day average on a down day: sellers are committed."
+    },
+    {
+     "id": "breakdown",
+     "weight": 1,
+     "because": "Closing at the 30-day low (52760.7)."
+    }
+   ],
+   "score": -3,
+   "action": "EXIT",
+   "reason": "Stop hit: 52760.7 <= 53446.9286.",
+   "trade": {
+    "side": "sell",
+    "qty": 0.016157,
+    "price": 52760.7,
+    "pnl": -111.09
+   }
+  },
+  "positionAfter": null,
+  "prevHash": "103578b3a426f4edc27aaf4d3d3fa31b06402648299fb35a4a1186636aac1331",
+  "hash": "1028165b38d0778e554686a36184c1cbfadc9776a5d726b212373080bd2e2b6d"
+ },
+ {
+  "symbol": "ETHUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "ETHUSD",
+   "asOf": "2026-12-03",
+   "price": 1611.36,
+   "chg1d": -2.05,
+   "chg7d": -4.53,
+   "sma20": 1705.268,
+   "sma50": 2050.919,
+   "rsi14": 32.39,
+   "atr14": 103.9329,
+   "volRatio": 2.53,
+   "high30": 2423.16,
+   "low30": 1611.36,
+   "fng": 13
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 13 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 1611.36 sits below SMA20 1705.268, which is below SMA50 2050.919: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -4.53% over 7 days."
+    },
+    {
+     "id": "volume_confirms_down",
+     "weight": 1,
+     "because": "Volume is 2.53x its 20-day average on a down day: sellers are committed."
+    },
+    {
+     "id": "breakdown",
+     "weight": 1,
+     "because": "Closing at the 30-day low (1611.36)."
+    }
+   ],
+   "score": -4,
+   "action": "HOLD",
+   "reason": "Bear case wins (score -4); long-only desk stays flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "1028165b38d0778e554686a36184c1cbfadc9776a5d726b212373080bd2e2b6d",
+  "hash": "be720435f8070903d6eea1647d18d29564ef286429923d2e9cf89db0caed1d78"
+ },
+ {
+  "symbol": "SOLUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "SOLUSD",
+   "asOf": "2026-12-03",
+   "price": 68.65,
+   "chg1d": -2.58,
+   "chg7d": -3.21,
+   "sma20": 71.3,
+   "sma50": 86.095,
+   "rsi14": 38.32,
+   "atr14": 4.4771,
+   "volRatio": 3.54,
+   "high30": 95.53,
+   "low30": 68.65,
+   "fng": 13
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 72.4,
+   "qty": 12.233613,
+   "stop": 64.2258,
+   "target": 84.6613
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 13 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 68.65 sits below SMA20 71.3, which is below SMA50 86.095: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -3.21% over 7 days."
+    },
+    {
+     "id": "volume_confirms_down",
+     "weight": 1,
+     "because": "Volume is 3.54x its 20-day average on a down day: sellers are committed."
+    },
+    {
+     "id": "breakdown",
+     "weight": 1,
+     "because": "Closing at the 30-day low (68.65)."
+    }
+   ],
+   "score": -4,
+   "action": "EXIT",
+   "reason": "Bear case now outweighs bull case (score -4).",
+   "trade": {
+    "side": "sell",
+    "qty": 12.233613,
+    "price": 68.65,
+    "pnl": -45.88
+   }
+  },
+  "positionAfter": null,
+  "prevHash": "be720435f8070903d6eea1647d18d29564ef286429923d2e9cf89db0caed1d78",
+  "hash": "d8c5abf1b94b4895a13d1ac2caec116a985b64fb4b4327991a8af294e29deb30"
  }
 ]
