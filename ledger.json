@@ -22638,5 +22638,218 @@
   "positionAfter": null,
   "prevHash": "be720435f8070903d6eea1647d18d29564ef286429923d2e9cf89db0caed1d78",
   "hash": "d8c5abf1b94b4895a13d1ac2caec116a985b64fb4b4327991a8af294e29deb30"
+ },
+ {
+  "symbol": "BTCUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "BTCUSD",
+   "asOf": "2026-12-04",
+   "price": 45432.7,
+   "chg1d": -13.89,
+   "chg7d": -24.11,
+   "sma20": 59858.145,
+   "sma50": 70602.154,
+   "rsi14": 18.4,
+   "atr14": 3903.8214,
+   "volRatio": 3.78,
+   "high30": 75979.9,
+   "low30": 45432.7,
+   "fng": 6
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "oversold",
+     "weight": 1,
+     "because": "RSI14 18.4 is oversold; mean reversion favors a bounce."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 6 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 45432.7 sits below SMA20 59858.145, which is below SMA50 70602.154: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -24.11% over 7 days."
+    },
+    {
+     "id": "volume_confirms_down",
+     "weight": 1,
+     "because": "Volume is 3.78x its 20-day average on a down day: sellers are committed."
+    },
+    {
+     "id": "breakdown",
+     "weight": 1,
+     "because": "Closing at the 30-day low (45432.7)."
+    }
+   ],
+   "score": -3,
+   "action": "HOLD",
+   "reason": "Bear case wins (score -3); long-only desk stays flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "d8c5abf1b94b4895a13d1ac2caec116a985b64fb4b4327991a8af294e29deb30",
+  "hash": "6ed3e19cc3051ca30b6362b216a1d9587e02bd470d8fbdcd27cc3d6e9ced2685"
+ },
+ {
+  "symbol": "ETHUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "ETHUSD",
+   "asOf": "2026-12-04",
+   "price": 1411.45,
+   "chg1d": -12.41,
+   "chg7d": -15.03,
+   "sma20": 1687.439,
+   "sma50": 2030.3602,
+   "rsi14": 28.01,
+   "atr14": 112.2329,
+   "volRatio": 4.06,
+   "high30": 2236.88,
+   "low30": 1411.45,
+   "fng": 6
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "oversold",
+     "weight": 1,
+     "because": "RSI14 28.01 is oversold; mean reversion favors a bounce."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 6 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 1411.45 sits below SMA20 1687.439, which is below SMA50 2030.3602: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -15.03% over 7 days."
+    },
+    {
+     "id": "volume_confirms_down",
+     "weight": 1,
+     "because": "Volume is 4.06x its 20-day average on a down day: sellers are committed."
+    },
+    {
+     "id": "breakdown",
+     "weight": 1,
+     "because": "Closing at the 30-day low (1411.45)."
+    }
+   ],
+   "score": -3,
+   "action": "HOLD",
+   "reason": "Bear case wins (score -3); long-only desk stays flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "6ed3e19cc3051ca30b6362b216a1d9587e02bd470d8fbdcd27cc3d6e9ced2685",
+  "hash": "086d4bf1f10876ab79866c954d1b47e3839ac7b6891cee5b41e428ec1e8a2fa6"
+ },
+ {
+  "symbol": "SOLUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "SOLUSD",
+   "asOf": "2026-12-04",
+   "price": 57.55,
+   "chg1d": -16.17,
+   "chg7d": -19.63,
+   "sma20": 70.6655,
+   "sma50": 85.1398,
+   "rsi14": 28.24,
+   "atr14": 5.2143,
+   "volRatio": 3.55,
+   "high30": 90.02,
+   "low30": 57.55,
+   "fng": 6
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "oversold",
+     "weight": 1,
+     "because": "RSI14 28.24 is oversold; mean reversion favors a bounce."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 6 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 57.55 sits below SMA20 70.6655, which is below SMA50 85.1398: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -19.63% over 7 days."
+    },
+    {
+     "id": "volume_confirms_down",
+     "weight": 1,
+     "because": "Volume is 3.55x its 20-day average on a down day: sellers are committed."
+    },
+    {
+     "id": "breakdown",
+     "weight": 1,
+     "because": "Closing at the 30-day low (57.55)."
+    }
+   ],
+   "score": -3,
+   "action": "HOLD",
+   "reason": "Bear case wins (score -3); long-only desk stays flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "086d4bf1f10876ab79866c954d1b47e3839ac7b6891cee5b41e428ec1e8a2fa6",
+  "hash": "da53aeca3a606adf1d7ed6a07abfd9e80ab42976633769494cc4f4ac5e5c4e60"
  }
 ]
