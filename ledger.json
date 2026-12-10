@@ -23688,5 +23688,173 @@
   "positionAfter": null,
   "prevHash": "504b91c024875441eadb75d35cbe2831feb5e7491e3753d97b9731b1a5c12092",
   "hash": "841cbab45ead3a58bafd45a89c146d6c4aaad618d30ea9bc1b764681d27a25ef"
+ },
+ {
+  "symbol": "BTCUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "BTCUSD",
+   "asOf": "2026-12-09",
+   "price": 50430,
+   "chg1d": 6.65,
+   "chg7d": -14.33,
+   "sma20": 55589.555,
+   "sma50": 67099.438,
+   "rsi14": 31.38,
+   "atr14": 3957.4929,
+   "volRatio": 1.05,
+   "high30": 73928.4,
+   "low30": 43027.7,
+   "fng": 5
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 5 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 50430 sits below SMA20 55589.555, which is below SMA50 67099.438: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -14.33% over 7 days."
+    }
+   ],
+   "score": -2,
+   "action": "HOLD",
+   "reason": "Bear case wins (score -2); long-only desk stays flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "841cbab45ead3a58bafd45a89c146d6c4aaad618d30ea9bc1b764681d27a25ef",
+  "hash": "24c01403a894f34b12b2f342d8b566eb701e2da6a8ed05a9588cbebc346efe66"
+ },
+ {
+  "symbol": "ETHUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "ETHUSD",
+   "asOf": "2026-12-09",
+   "price": 1510.03,
+   "chg1d": 5.73,
+   "chg7d": -8.21,
+   "sma20": 1594.0475,
+   "sma50": 1931.549,
+   "rsi14": 35.14,
+   "atr14": 117.1557,
+   "volRatio": 1.13,
+   "high30": 2053.48,
+   "low30": 1328.03,
+   "fng": 5
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 5 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 1510.03 sits below SMA20 1594.0475, which is below SMA50 1931.549: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -8.21% over 7 days."
+    }
+   ],
+   "score": -2,
+   "action": "HOLD",
+   "reason": "Bear case wins (score -2); long-only desk stays flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "24c01403a894f34b12b2f342d8b566eb701e2da6a8ed05a9588cbebc346efe66",
+  "hash": "61f03b18161c70ce39abfd9cbedcae35f1bd49dcb7087bff4274722d8992e025"
+ },
+ {
+  "symbol": "SOLUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "SOLUSD",
+   "asOf": "2026-12-09",
+   "price": 62.34,
+   "chg1d": 4.46,
+   "chg7d": -11.54,
+   "sma20": 67.3065,
+   "sma50": 80.6552,
+   "rsi14": 36.65,
+   "atr14": 5.095,
+   "volRatio": 1.23,
+   "high30": 83.24,
+   "low30": 56.56,
+   "fng": 5
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 5 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 62.34 sits below SMA20 67.3065, which is below SMA50 80.6552: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -11.54% over 7 days."
+    }
+   ],
+   "score": -2,
+   "action": "HOLD",
+   "reason": "Bear case wins (score -2); long-only desk stays flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "61f03b18161c70ce39abfd9cbedcae35f1bd49dcb7087bff4274722d8992e025",
+  "hash": "a8b484b3d6880dc598ca13e394729b339930d1d4314ad9326cebb62e1dd67d06"
  }
 ]
