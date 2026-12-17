@@ -25010,5 +25010,188 @@
   "positionAfter": null,
   "prevHash": "fda9ecc0d0cb40463b0bfeb435505218d8b8f0f11cb8bcbf62b38c0a24922134",
   "hash": "56b3b6a0e27b8b151f6e6ff4bd28aca6a920a2dfe261b41c2d87338211426ed1"
+ },
+ {
+  "symbol": "BTCUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "BTCUSD",
+   "asOf": "2026-12-16",
+   "price": 43980.8,
+   "chg1d": -0.58,
+   "chg7d": -12.79,
+   "sma20": 50639.705,
+   "sma50": 62196.308,
+   "rsi14": 26.29,
+   "atr14": 3976.2714,
+   "volRatio": 0.78,
+   "high30": 64877,
+   "low30": 43027.7,
+   "fng": 6
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "oversold",
+     "weight": 1,
+     "because": "RSI14 26.29 is oversold; mean reversion favors a bounce."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 6 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 43980.8 sits below SMA20 50639.705, which is below SMA50 62196.308: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -12.79% over 7 days."
+    }
+   ],
+   "score": -1,
+   "action": "HOLD",
+   "reason": "No edge (score -1); stay flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "56b3b6a0e27b8b151f6e6ff4bd28aca6a920a2dfe261b41c2d87338211426ed1",
+  "hash": "0c0794254fc79881b8470463f2f6d9efb204584939db65a26bd5dcbd27b3ac7f"
+ },
+ {
+  "symbol": "ETHUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "ETHUSD",
+   "asOf": "2026-12-16",
+   "price": 1358.81,
+   "chg1d": -1.46,
+   "chg7d": -10.01,
+   "sma20": 1501.8965,
+   "sma50": 1798.5998,
+   "rsi14": 30.15,
+   "atr14": 116.6843,
+   "volRatio": 0.98,
+   "high30": 1822.9,
+   "low30": 1328.03,
+   "fng": 6
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 6 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 1358.81 sits below SMA20 1501.8965, which is below SMA50 1798.5998: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -10.01% over 7 days."
+    }
+   ],
+   "score": -2,
+   "action": "HOLD",
+   "reason": "Bear case wins (score -2); long-only desk stays flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "0c0794254fc79881b8470463f2f6d9efb204584939db65a26bd5dcbd27b3ac7f",
+  "hash": "4da6e24de6e76783be17bb9291b738d78d3e50d7ba6b2307dbfcb9a0f93ecc17"
+ },
+ {
+  "symbol": "SOLUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "SOLUSD",
+   "asOf": "2026-12-16",
+   "price": 54.15,
+   "chg1d": -1.24,
+   "chg7d": -13.14,
+   "sma20": 62.4165,
+   "sma50": 74.1746,
+   "rsi14": 25.03,
+   "atr14": 5.0571,
+   "volRatio": 0.59,
+   "high30": 75.11,
+   "low30": 54.15,
+   "fng": 6
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "oversold",
+     "weight": 1,
+     "because": "RSI14 25.03 is oversold; mean reversion favors a bounce."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 6 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 54.15 sits below SMA20 62.4165, which is below SMA50 74.1746: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -13.14% over 7 days."
+    },
+    {
+     "id": "breakdown",
+     "weight": 1,
+     "because": "Closing at the 30-day low (54.15)."
+    }
+   ],
+   "score": -2,
+   "action": "HOLD",
+   "reason": "Bear case wins (score -2); long-only desk stays flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "4da6e24de6e76783be17bb9291b738d78d3e50d7ba6b2307dbfcb9a0f93ecc17",
+  "hash": "93f86f2a58d12b8e5315be7a40cf2c88bc696faf4c65525fa66140df730a56ff"
  }
 ]
