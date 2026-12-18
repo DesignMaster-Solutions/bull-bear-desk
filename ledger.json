@@ -25193,5 +25193,181 @@
   "positionAfter": null,
   "prevHash": "4da6e24de6e76783be17bb9291b738d78d3e50d7ba6b2307dbfcb9a0f93ecc17",
   "hash": "93f86f2a58d12b8e5315be7a40cf2c88bc696faf4c65525fa66140df730a56ff"
+ },
+ {
+  "symbol": "BTCUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "BTCUSD",
+   "asOf": "2026-12-17",
+   "price": 44774.6,
+   "chg1d": 1.8,
+   "chg7d": -4.46,
+   "sma20": 49885.25,
+   "sma50": 61466.058,
+   "rsi14": 34.69,
+   "atr14": 3534.8,
+   "volRatio": 0.74,
+   "high30": 62984.6,
+   "low30": 43027.7,
+   "fng": 8,
+   "kol": {
+    "token": "BTC",
+    "side": "bull",
+    "bull": 4,
+    "bear": 1,
+    "voices": 8,
+    "conviction": 0.3
+   }
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 8 (extreme fear): contrarian buy zone."
+    },
+    {
+     "id": "kol_converge_bull",
+     "weight": 2,
+     "because": "4 of 8 trusted voices converge bullish on BTC (avg conviction 0.3)."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 44774.6 sits below SMA20 49885.25, which is below SMA50 61466.058: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -4.46% over 7 days."
+    }
+   ],
+   "score": 0,
+   "action": "HOLD",
+   "reason": "No edge (score 0); stay flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "93f86f2a58d12b8e5315be7a40cf2c88bc696faf4c65525fa66140df730a56ff",
+  "hash": "d28527274bab692d820f1de69995e9bc51a260700fbc9b8192f862c4ef57cc6e"
+ },
+ {
+  "symbol": "ETHUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "ETHUSD",
+   "asOf": "2026-12-17",
+   "price": 1435.42,
+   "chg1d": 5.64,
+   "chg7d": -0.86,
+   "sma20": 1490.616,
+   "sma50": 1780.1638,
+   "rsi14": 38.48,
+   "atr14": 113.9321,
+   "volRatio": 0.91,
+   "high30": 1774.77,
+   "low30": 1328.03,
+   "fng": 8
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 8 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 1435.42 sits below SMA20 1490.616, which is below SMA50 1780.1638: the trend is down."
+    }
+   ],
+   "score": -1,
+   "action": "HOLD",
+   "reason": "No edge (score -1); stay flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "d28527274bab692d820f1de69995e9bc51a260700fbc9b8192f862c4ef57cc6e",
+  "hash": "d88094234f45fa35e5cf5b5866f677d417483310ce485a0ca28eb1a050079391"
+ },
+ {
+  "symbol": "SOLUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "SOLUSD",
+   "asOf": "2026-12-17",
+   "price": 56.04,
+   "chg1d": 3.49,
+   "chg7d": -3.28,
+   "sma20": 61.638,
+   "sma50": 73.2488,
+   "rsi14": 30.75,
+   "atr14": 4.7393,
+   "volRatio": 0.59,
+   "high30": 73.55,
+   "low30": 54.15,
+   "fng": 8
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 8 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "trend_down",
+     "weight": 2,
+     "because": "Price 56.04 sits below SMA20 61.638, which is below SMA50 73.2488: the trend is down."
+    },
+    {
+     "id": "momentum_7d_down",
+     "weight": 1,
+     "because": "Down -3.28% over 7 days."
+    }
+   ],
+   "score": -2,
+   "action": "HOLD",
+   "reason": "Bear case wins (score -2); long-only desk stays flat.",
+   "trade": null
+  },
+  "positionAfter": null,
+  "prevHash": "d88094234f45fa35e5cf5b5866f677d417483310ce485a0ca28eb1a050079391",
+  "hash": "179027f07d3442280baf44ef1191df4508e27da54f408019cea658c550b3f74a"
  }
 ]
