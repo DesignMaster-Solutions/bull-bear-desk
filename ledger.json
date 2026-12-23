@@ -26066,5 +26066,191 @@
   "positionAfter": null,
   "prevHash": "d472371832cbd998c909eb809f18e0a96feced0343ef1087ebc74a9a8b6d4a41",
   "hash": "4a05630467da1a82bc048b1759bdee5287144eca74c12fd3dc84ec587d674f5b"
+ },
+ {
+  "symbol": "BTCUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "BTCUSD",
+   "asOf": "2026-12-22",
+   "price": 47965.6,
+   "chg1d": 6.6,
+   "chg7d": 8.42,
+   "sma20": 46624.735,
+   "sma50": 58361.07,
+   "rsi14": 51.78,
+   "atr14": 2586.2571,
+   "volRatio": 0.99,
+   "high30": 61214.3,
+   "low30": 43027.7,
+   "fng": 12
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "momentum_7d_up",
+     "weight": 1,
+     "because": "Up 8.42% over 7 days."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 12 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [],
+   "score": 2,
+   "action": "BUY",
+   "reason": "Bull case wins (score 2). Size so a stop-out loses at most 1% of equity, capped at 25% exposure.",
+   "trade": {
+    "side": "buy",
+    "qty": 0.019333,
+    "price": 47965.6,
+    "stop": 42793.0858,
+    "target": 55724.3713
+   }
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 47965.6,
+   "qty": 0.019333,
+   "stop": 42793.0858,
+   "target": 55724.3713
+  },
+  "prevHash": "4a05630467da1a82bc048b1759bdee5287144eca74c12fd3dc84ec587d674f5b",
+  "hash": "02f9b1c27996b0b41002cf73177c1c0536d71dbed54257988f88ee0763eda1b1"
+ },
+ {
+  "symbol": "ETHUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "ETHUSD",
+   "asOf": "2026-12-22",
+   "price": 1544.5,
+   "chg1d": 3.97,
+   "chg7d": 12,
+   "sma20": 1459.51,
+   "sma50": 1707.835,
+   "rsi14": 59.43,
+   "atr14": 94.5914,
+   "volRatio": 1.26,
+   "high30": 1708.64,
+   "low30": 1328.03,
+   "fng": 12
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 1514.6,
+   "qty": 0.495473,
+   "stop": 1312.7728,
+   "target": 1817.3408
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "momentum_7d_up",
+     "weight": 1,
+     "because": "Up 12% over 7 days."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 12 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [],
+   "score": 2,
+   "action": "HOLD",
+   "reason": "Keep the long: score 2, stop 1312.7728, target 1817.3408.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 1514.6,
+   "qty": 0.495473,
+   "stop": 1312.7728,
+   "target": 1817.3408
+  },
+  "prevHash": "02f9b1c27996b0b41002cf73177c1c0536d71dbed54257988f88ee0763eda1b1",
+  "hash": "c4997d316a4752eec84b03df39fd6fb6c6a47dfad04a4ee488e923e8385fa93e"
+ },
+ {
+  "symbol": "SOLUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "SOLUSD",
+   "asOf": "2026-12-22",
+   "price": 60.32,
+   "chg1d": 4.05,
+   "chg7d": 10.01,
+   "sma20": 58.565,
+   "sma50": 69.7,
+   "rsi14": 51.44,
+   "atr14": 3.5971,
+   "volRatio": 1.07,
+   "high30": 72.48,
+   "low30": 54.15,
+   "fng": 12
+  },
+  "positionBefore": null,
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "momentum_7d_up",
+     "weight": 1,
+     "because": "Up 10.01% over 7 days."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 12 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [],
+   "score": 2,
+   "action": "BUY",
+   "reason": "Bull case wins (score 2). Size so a stop-out loses at most 1% of equity, capped at 25% exposure.",
+   "trade": {
+    "side": "buy",
+    "qty": 13.900086,
+    "price": 60.32,
+    "stop": 53.1258,
+    "target": 71.1113
+   }
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 60.32,
+   "qty": 13.900086,
+   "stop": 53.1258,
+   "target": 71.1113
+  },
+  "prevHash": "c4997d316a4752eec84b03df39fd6fb6c6a47dfad04a4ee488e923e8385fa93e",
+  "hash": "caa4b31630a07bb6ca5703674e59d307e152f990eab7a2455c4ce9adf41614da"
  }
 ]
