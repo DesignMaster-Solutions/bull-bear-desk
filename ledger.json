@@ -26252,5 +26252,191 @@
   },
   "prevHash": "c4997d316a4752eec84b03df39fd6fb6c6a47dfad04a4ee488e923e8385fa93e",
   "hash": "caa4b31630a07bb6ca5703674e59d307e152f990eab7a2455c4ce9adf41614da"
+ },
+ {
+  "symbol": "BTCUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "BTCUSD",
+   "asOf": "2026-12-23",
+   "price": 47004.6,
+   "chg1d": -2,
+   "chg7d": 6.88,
+   "sma20": 46336.93,
+   "sma50": 57754.528,
+   "rsi14": 39.9,
+   "atr14": 2423.8929,
+   "volRatio": 0.49,
+   "high30": 60499.2,
+   "low30": 43027.7,
+   "fng": 10
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 47965.6,
+   "qty": 0.019333,
+   "stop": 42793.0858,
+   "target": 55724.3713
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "momentum_7d_up",
+     "weight": 1,
+     "because": "Up 6.88% over 7 days."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 10 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [],
+   "score": 2,
+   "action": "HOLD",
+   "reason": "Keep the long: score 2, stop 42793.0858, target 55724.3713.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 47965.6,
+   "qty": 0.019333,
+   "stop": 42793.0858,
+   "target": 55724.3713
+  },
+  "prevHash": "caa4b31630a07bb6ca5703674e59d307e152f990eab7a2455c4ce9adf41614da",
+  "hash": "d90a6cc8e19eb0d0d8a2e068a47bc9448a11852b4e2dea224af544b869d8c975"
+ },
+ {
+  "symbol": "ETHUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "ETHUSD",
+   "asOf": "2026-12-23",
+   "price": 1524.42,
+   "chg1d": -1.3,
+   "chg7d": 12.19,
+   "sma20": 1455.163,
+   "sma50": 1692.8944,
+   "rsi14": 51.3,
+   "atr14": 89.3264,
+   "volRatio": 0.69,
+   "high30": 1690.58,
+   "low30": 1328.03,
+   "fng": 10
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 1514.6,
+   "qty": 0.495473,
+   "stop": 1312.7728,
+   "target": 1817.3408
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "momentum_7d_up",
+     "weight": 1,
+     "because": "Up 12.19% over 7 days."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 10 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [],
+   "score": 2,
+   "action": "HOLD",
+   "reason": "Keep the long: score 2, stop 1312.7728, target 1817.3408.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 1514.6,
+   "qty": 0.495473,
+   "stop": 1312.7728,
+   "target": 1817.3408
+  },
+  "prevHash": "d90a6cc8e19eb0d0d8a2e068a47bc9448a11852b4e2dea224af544b869d8c975",
+  "hash": "1d146929cb79d3bb53796a5fee5cefcfcf9e11015c3d85db1cdf23daa91e4799"
+ },
+ {
+  "symbol": "SOLUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "SOLUSD",
+   "asOf": "2026-12-23",
+   "price": 59.16,
+   "chg1d": -1.92,
+   "chg7d": 9.25,
+   "sma20": 58.0905,
+   "sma50": 69.029,
+   "rsi14": 42.35,
+   "atr14": 3.2714,
+   "volRatio": 0.54,
+   "high30": 72.48,
+   "low30": 54.15,
+   "fng": 10
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 60.32,
+   "qty": 13.900086,
+   "stop": 53.1258,
+   "target": 71.1113
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "momentum_7d_up",
+     "weight": 1,
+     "because": "Up 9.25% over 7 days."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 10 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [],
+   "score": 2,
+   "action": "HOLD",
+   "reason": "Keep the long: score 2, stop 53.1258, target 71.1113.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 60.32,
+   "qty": 13.900086,
+   "stop": 53.1258,
+   "target": 71.1113
+  },
+  "prevHash": "1d146929cb79d3bb53796a5fee5cefcfcf9e11015c3d85db1cdf23daa91e4799",
+  "hash": "dc01b2c45bc6d28988ca4f3736b8617a003c1e76b1e3bec7ad2404cb66bda58d"
  }
 ]
