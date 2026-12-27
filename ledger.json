@@ -26810,5 +26810,194 @@
   },
   "prevHash": "235e188ce0f4fb8fa02631280d8ebff13c4c1b13052905ccf1cb56818ceb26f2",
   "hash": "df504501f0135fd775461ab5a4f8bb3ca664892741b380bf000675640e99e36b"
+ },
+ {
+  "symbol": "BTCUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "BTCUSD",
+   "asOf": "2026-12-26",
+   "price": 49298.1,
+   "chg1d": -1.14,
+   "chg7d": 4.8,
+   "sma20": 47011.91,
+   "sma50": 56078.198,
+   "rsi14": 55.27,
+   "atr14": 2413.0071,
+   "volRatio": 0.55,
+   "high30": 59953.9,
+   "low30": 43027.7,
+   "fng": 15,
+   "kol": {
+    "token": "BTC",
+    "side": "bull",
+    "bull": 3,
+    "bear": 1,
+    "voices": 8,
+    "conviction": 0.33
+   }
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 47965.6,
+   "qty": 0.019333,
+   "stop": 42793.0858,
+   "target": 55724.3713
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "momentum_7d_up",
+     "weight": 1,
+     "because": "Up 4.8% over 7 days."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 15 (extreme fear): contrarian buy zone."
+    },
+    {
+     "id": "kol_converge_bull",
+     "weight": 2,
+     "because": "3 of 8 trusted voices converge bullish on BTC (avg conviction 0.33)."
+    }
+   ],
+   "bear": [],
+   "score": 4,
+   "action": "HOLD",
+   "reason": "Keep the long: score 4, stop 42793.0858, target 55724.3713.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 47965.6,
+   "qty": 0.019333,
+   "stop": 42793.0858,
+   "target": 55724.3713
+  },
+  "prevHash": "df504501f0135fd775461ab5a4f8bb3ca664892741b380bf000675640e99e36b",
+  "hash": "b6ef58340c03fe273854a57212d4d1172bb83345511a90cca12b3cd9b27000ba"
+ },
+ {
+  "symbol": "ETHUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "ETHUSD",
+   "asOf": "2026-12-26",
+   "price": 1577.99,
+   "chg1d": -0.62,
+   "chg7d": 0.95,
+   "sma20": 1482.9495,
+   "sma50": 1649.5402,
+   "rsi14": 60.82,
+   "atr14": 91.8229,
+   "volRatio": 0.61,
+   "high30": 1663.45,
+   "low30": 1328.03,
+   "fng": 15
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 1514.6,
+   "qty": 0.495473,
+   "stop": 1312.7728,
+   "target": 1817.3408
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 15 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [],
+   "score": 1,
+   "action": "HOLD",
+   "reason": "Keep the long: score 1, stop 1312.7728, target 1817.3408.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 1514.6,
+   "qty": 0.495473,
+   "stop": 1312.7728,
+   "target": 1817.3408
+  },
+  "prevHash": "b6ef58340c03fe273854a57212d4d1172bb83345511a90cca12b3cd9b27000ba",
+  "hash": "08e38c302b4b7d114d2563607f8088d8cf93ed88220cdd5e689c446c49c4359c"
+ },
+ {
+  "symbol": "SOLUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "SOLUSD",
+   "asOf": "2026-12-26",
+   "price": 59.92,
+   "chg1d": -2.24,
+   "chg7d": -0.55,
+   "sma20": 58.4475,
+   "sma50": 67.1814,
+   "rsi14": 57.47,
+   "atr14": 3.1607,
+   "volRatio": 0.36,
+   "high30": 72.48,
+   "low30": 54.15,
+   "fng": 15
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 60.32,
+   "qty": 13.900086,
+   "stop": 53.1258,
+   "target": 71.1113
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 15 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [],
+   "score": 1,
+   "action": "HOLD",
+   "reason": "Keep the long: score 1, stop 53.1258, target 71.1113.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 60.32,
+   "qty": 13.900086,
+   "stop": 53.1258,
+   "target": 71.1113
+  },
+  "prevHash": "08e38c302b4b7d114d2563607f8088d8cf93ed88220cdd5e689c446c49c4359c",
+  "hash": "e56eacfb71e4b09e6a92329729bc31ecd6e6903567367fcd4276e233bd1875e7"
  }
 ]
