@@ -27175,5 +27175,211 @@
   },
   "prevHash": "6709a58f979b31f4ddd03710973a83dafc106974a0f803432cff26b7f5329c91",
   "hash": "8125a2391ec1a20efb18bc77cd53aca307cd12e9997dfe738d0d0a20f27e8eb7"
+ },
+ {
+  "symbol": "BTCUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "BTCUSD",
+   "asOf": "2026-12-28",
+   "price": 48968.4,
+   "chg1d": -0.56,
+   "chg7d": 8.83,
+   "sma20": 47188.285,
+   "sma50": 55032.612,
+   "rsi14": 61.26,
+   "atr14": 2338.5571,
+   "volRatio": 0.77,
+   "high30": 59953.9,
+   "low30": 43027.7,
+   "fng": 13,
+   "kol": {
+    "token": "BTC",
+    "side": "bear",
+    "bull": 1,
+    "bear": 3,
+    "voices": 8,
+    "conviction": 0.5
+   }
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 47965.6,
+   "qty": 0.019333,
+   "stop": 42793.0858,
+   "target": 55724.3713
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "momentum_7d_up",
+     "weight": 1,
+     "because": "Up 8.83% over 7 days."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 13 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "kol_converge_bear",
+     "weight": 2,
+     "because": "3 of 8 trusted voices converge bearish on BTC (avg conviction 0.5)."
+    }
+   ],
+   "score": 0,
+   "action": "HOLD",
+   "reason": "Keep the long: score 0, stop 42793.0858, target 55724.3713.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 47965.6,
+   "qty": 0.019333,
+   "stop": 42793.0858,
+   "target": 55724.3713
+  },
+  "prevHash": "8125a2391ec1a20efb18bc77cd53aca307cd12e9997dfe738d0d0a20f27e8eb7",
+  "hash": "cdcbffa6167abcb54b2e6cd87d752bb0121c19e888ce88de3ce271766ab9d392"
+ },
+ {
+  "symbol": "ETHUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "ETHUSD",
+   "asOf": "2026-12-28",
+   "price": 1573.05,
+   "chg1d": -0.31,
+   "chg7d": 5.9,
+   "sma20": 1496.9835,
+   "sma50": 1625.341,
+   "rsi14": 70.41,
+   "atr14": 88.1721,
+   "volRatio": 0.82,
+   "high30": 1663.45,
+   "low30": 1328.03,
+   "fng": 13
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 1514.6,
+   "qty": 0.495473,
+   "stop": 1312.7728,
+   "target": 1817.3408
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "momentum_7d_up",
+     "weight": 1,
+     "because": "Up 5.9% over 7 days."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 13 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "overbought",
+     "weight": 1,
+     "because": "RSI14 70.41 is overbought; the move is stretched."
+    }
+   ],
+   "score": 1,
+   "action": "HOLD",
+   "reason": "Keep the long: score 1, stop 1312.7728, target 1817.3408.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 1514.6,
+   "qty": 0.495473,
+   "stop": 1312.7728,
+   "target": 1817.3408
+  },
+  "prevHash": "cdcbffa6167abcb54b2e6cd87d752bb0121c19e888ce88de3ce271766ab9d392",
+  "hash": "8ca743333d382cc55960033a33b4b08149cfad856b0406f779d353bdcbc3b1e3"
+ },
+ {
+  "symbol": "SOLUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "SOLUSD",
+   "asOf": "2026-12-28",
+   "price": 60.05,
+   "chg1d": 0.5,
+   "chg7d": 3.59,
+   "sma20": 58.499,
+   "sma50": 66.055,
+   "rsi14": 61.96,
+   "atr14": 3.0893,
+   "volRatio": 0.71,
+   "high30": 72.48,
+   "low30": 54.15,
+   "fng": 13
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 60.32,
+   "qty": 13.900086,
+   "stop": 53.1258,
+   "target": 71.1113
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "momentum_7d_up",
+     "weight": 1,
+     "because": "Up 3.59% over 7 days."
+    },
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 13 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [],
+   "score": 2,
+   "action": "HOLD",
+   "reason": "Keep the long: score 2, stop 53.1258, target 71.1113.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 60.32,
+   "qty": 13.900086,
+   "stop": 53.1258,
+   "target": 71.1113
+  },
+  "prevHash": "8ca743333d382cc55960033a33b4b08149cfad856b0406f779d353bdcbc3b1e3",
+  "hash": "9eb74d420f7f4f57c385c6d8210322d660726fd22e00b11d843739e12b3bfffd"
  }
 ]
