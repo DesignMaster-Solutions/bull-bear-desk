@@ -27381,5 +27381,190 @@
   },
   "prevHash": "8ca743333d382cc55960033a33b4b08149cfad856b0406f779d353bdcbc3b1e3",
   "hash": "9eb74d420f7f4f57c385c6d8210322d660726fd22e00b11d843739e12b3bfffd"
+ },
+ {
+  "symbol": "BTCUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "BTCUSD",
+   "asOf": "2026-12-29",
+   "price": 48023,
+   "chg1d": -1.93,
+   "chg7d": 0.12,
+   "sma20": 47067.935,
+   "sma50": 54488.01,
+   "rsi14": 63.52,
+   "atr14": 2272.7571,
+   "volRatio": 0.52,
+   "high30": 59636.3,
+   "low30": 43027.7,
+   "fng": 12,
+   "kol": {
+    "token": "BTC",
+    "side": "bear",
+    "bull": 0,
+    "bear": 4,
+    "voices": 8,
+    "conviction": 0.3
+   }
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 47965.6,
+   "qty": 0.019333,
+   "stop": 42793.0858,
+   "target": 55724.3713
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 12 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [
+    {
+     "id": "kol_converge_bear",
+     "weight": 2,
+     "because": "4 of 8 trusted voices converge bearish on BTC (avg conviction 0.3)."
+    }
+   ],
+   "score": -1,
+   "action": "HOLD",
+   "reason": "Keep the long: score -1, stop 42793.0858, target 55724.3713.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 47965.6,
+   "qty": 0.019333,
+   "stop": 42793.0858,
+   "target": 55724.3713
+  },
+  "prevHash": "9eb74d420f7f4f57c385c6d8210322d660726fd22e00b11d843739e12b3bfffd",
+  "hash": "4ff4f7754cb231b248719b9d4a89de2d3a9e1f5b00a28cf6983e196bd4afd594"
+ },
+ {
+  "symbol": "ETHUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "ETHUSD",
+   "asOf": "2026-12-29",
+   "price": 1536.01,
+   "chg1d": -2.35,
+   "chg7d": -0.55,
+   "sma20": 1498.2825,
+   "sma50": 1613.4082,
+   "rsi14": 65.81,
+   "atr14": 87.7521,
+   "volRatio": 0.54,
+   "high30": 1663.45,
+   "low30": 1328.03,
+   "fng": 12
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 1514.6,
+   "qty": 0.495473,
+   "stop": 1312.7728,
+   "target": 1817.3408
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 12 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [],
+   "score": 1,
+   "action": "HOLD",
+   "reason": "Keep the long: score 1, stop 1312.7728, target 1817.3408.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 1514.6,
+   "qty": 0.495473,
+   "stop": 1312.7728,
+   "target": 1817.3408
+  },
+  "prevHash": "4ff4f7754cb231b248719b9d4a89de2d3a9e1f5b00a28cf6983e196bd4afd594",
+  "hash": "75db5d903e7f7ae3515353f29b2431b5d97e9ed7a1015996bcc5ce876303f113"
+ },
+ {
+  "symbol": "SOLUSD",
+  "mode": "live",
+  "evidence": {
+   "symbol": "SOLUSD",
+   "asOf": "2026-12-29",
+   "price": 59.3,
+   "chg1d": -1.25,
+   "chg7d": -1.69,
+   "sma20": 58.347,
+   "sma50": 65.5088,
+   "rsi14": 62.93,
+   "atr14": 3.0721,
+   "volRatio": 0.69,
+   "high30": 72.48,
+   "low30": 54.15,
+   "fng": 12
+  },
+  "positionBefore": {
+   "side": "long",
+   "entry": 60.32,
+   "qty": 13.900086,
+   "stop": 53.1258,
+   "target": 71.1113
+  },
+  "risk": {
+   "equity": 10000,
+   "riskPct": 1,
+   "atrStop": 2,
+   "atrTarget": 3,
+   "maxPositionPct": 25
+  },
+  "verdict": {
+   "rules": "bbd-2",
+   "bull": [
+    {
+     "id": "crowd_fear",
+     "weight": 1,
+     "because": "Fear & Greed at 12 (extreme fear): contrarian buy zone."
+    }
+   ],
+   "bear": [],
+   "score": 1,
+   "action": "HOLD",
+   "reason": "Keep the long: score 1, stop 53.1258, target 71.1113.",
+   "trade": null
+  },
+  "positionAfter": {
+   "side": "long",
+   "entry": 60.32,
+   "qty": 13.900086,
+   "stop": 53.1258,
+   "target": 71.1113
+  },
+  "prevHash": "75db5d903e7f7ae3515353f29b2431b5d97e9ed7a1015996bcc5ce876303f113",
+  "hash": "128f67808211970337e0cfa79ef2acd768223ccbc46cc6faa6509293ee4ac788"
  }
 ]
